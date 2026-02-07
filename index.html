@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divs and Sections</title>
+     <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            color: #222;
+        }
+
+        section {
+            padding: 30px 20px;
+        }
+
+        hr {
+            border: none;
+            height: 2px;
+            background-color: #ddd;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background-color: #b3b3b3;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        /* TABLE SECTION */
+        .table-section {
+            background-color: #87ceeb;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ccc;
+            text-align: left;
+        }
+
+        th {
+            background-color: #d9f2fb;
+        }
+
+        /* INFO SECTION */
+        .info-section {
+            background-color: #ffffff;
+            display: flex;
+            gap: 20px;
+        }
+
+        .info-box {
+            flex: 1;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .note {
+            background-color: #e6f4ea;
+        }
+
+        .report {
+            background-color: #f3e8ff;
+        }
+
+        .radio-group label {
+            display: block;
+            margin: 8px 0;
+        }
+
+        /* FORM SECTION */
+        .form-section {
+            background-color: #fdfdfd;
+        }
+
+        form {
+            max-width: 500px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            background-color: #555;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #333;
+        }
+         </style>
+</head>
+<body>
+
+    <!-- SECTION 1: HERO -->
+    <section class="hero">
+        <h1>ASSET REPORT</h1>
+    </section>
+
+    <hr>
+
+    <!-- SECTION 2: TABLE -->
+    <section class="table-section">
+        <table>
+            <tr>
+                <th>Asset Name</th>
+                <th>Asset Number</th>
+                <th>Condition</th>
+                <th>Location</th>
+            </tr>
+            <tr>
+                <td>Laptop Lenovo X240</td>
+                <td>24567</td>
+                <td>Old</td>
+                <td>Computer Room</td>
+            </tr>
+            <tr>
+                <td>Laptop Office Desk</td>
+                <td>09876</td>
+                <td>Need Repair</td>
+                <td>Board Room</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- SECTION 3: NOTES -->
+    <section class="info-section">
+        <div class="info-box note">
+            <strong>Note:</strong><br>
+            The two assets are weak and need to be replaced ASAP.
+        </div>
+
+        <div class="info-box report">
+            <strong>Reported To:</strong>
+            <div class="radio-group">
+                <label>
+                    <input type="radio" name="reported"> Procurement Officer
+                </label>
+                <label>
+                    <input type="radio" name="reported"> Hub Manager
+                </label>
+                <label>
+                    <input type="radio" name="reported"> Operations Officer
+                </label>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <!-- SECTION 4: FORM -->
+    <section class="form-section">
+        <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label for="date">Date</label>
+            <input type="date" id="date">
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+</body>
+</html>
